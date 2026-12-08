@@ -59,3 +59,6 @@ Weitere Informationen zu Google Web Fonts finden Sie unter https://developers.go
 Wir binden die Landkarten des Dienstes "OpenStreetMap" ein (https://www.openstreetmap.org/), die auf Grundlage der Open Data Commons Open Database Lizenz (ODbL) durch die OpenStreetMap Foundation (OSMF) angeboten werden. [Datenschutzerklärung der OSMF](https://osmfoundation.org/wiki/Privacy_Policy).
 
 Nach unserer Kenntnis werden die Daten der Nutzer durch OpenStreetMap ausschließlich zu Zwecken der Darstellung der Kartenfunktionen und Zwischenspeicherung der gewählten Einstellungen verwendet. Zu diesen Daten können insbesondere IP-Adressen und Standortdaten der Nutzer gehören, die jedoch nicht ohne deren Einwilligung (im Regelfall im Rahmen der Einstellungen ihrer Mobilgeräte vollzogen), erhoben werden.
+
+## 10. FOSSGIS-OPENSTREETMAP-DIENSTE
+Wir stellen eine Reihe von [auf OpenStreetMap basierenden Diensten](https://fossgis.de/arbeitsgruppen/osm-server/nutzungsbedingungen/) kostenlos zur Verfügung. Für die Nutzung dieser Server gilt das oben Genannte analog. Wir machen keine Zusagen darüber, bei welchen Dienstleistern diese Server betrieben werden. Ebenso können wir für diese kostenlosen Dienste keine Auftragsdatenverarbeitungsverträge nach DGSVO anbieten. 
