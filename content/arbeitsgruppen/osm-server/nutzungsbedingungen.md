@@ -65,6 +65,8 @@ License 1.0.
   Apps gilt dies für die Website der App und deren Einträge in App-Stores.
 * Ausdrücklich empfohlen: Die URLs unserer Services sollten nicht in der App
   fest einprogrammiert werden.
+* Menschen-initierte Anfragen sind okay bis zu einem Limit von durchschnittlich
+  10 Anfragen pro Minute über die ganze Applikation (über alle Nutzer).
 
 #### Technische Nutzungsvoraussetzungen
 
@@ -102,10 +104,17 @@ normalerweise alle der oben stehenden technischen Nutzungsvoraussetzungen ein.
 * Das Herunterladen von Tiles größerer Gebiete (z.B. zur Offline-Nutzung) ist
   untersagt.
 * Die Tiles von tile.openstreetmap.de unterliegen der Lizenz CC-BY-SA 2.0.
+* Menschen-initierte Anfragen sind okay bis zu einem Limit von durchschnittlich 10
+  Anfragen pro Minute über die ganze Applikation. Das Limit von durchschnittlich 10
+  Anfragen pro Minute bezieht sich auf die Summe aller Nutzer.
 
 ### Zusätzliche Bedingungen für die Nutzung der Routingserver (routing.openstreetmap.de, valhalla1.openstreetmap.de)
 
-* Maximal eine Anfrage pro Sekunde.
+* Menschen-initierte Anfragen sind okay bis zu einem Limit von durchschnittlich 10
+  Anfragen pro Minute über die ganze Applikation. Das Limit von durchschnittlich 10
+  Anfragen pro Minute bezieht sich auf die Summe aller Nutzer.
+* Jegliche automatisch generierten Anfragen oder Skripte: einmalig 50000
+  ist okay bei 1 req/s oder durschnittlich 1000 pro Tag.
 
 ### Datenschutz
 
@@ -137,8 +146,9 @@ steht. Wir garantieren keine Verfügbarkeit.
 
 Zum [Impressum](https://www.fossgis.de/impressum.html) des FOSSGIS e.V.
 
-Für Fragen wenden Sie sich bitte an info@fossgis.de.
-
+Bitte keine Fragen zur Auslegung oder zu Ausnahmen von den
+Nutzungsbedingungen. Im Zweifelsfalle nutzen Sie bitte einen kommerziellen
+Anbieter. Wir haben keine Kapazität, auf solche Anfragen zu antworten.
 
 
 
@@ -179,6 +189,9 @@ They do not apply to umap, Overpass, routing, or tile servers operated by other 
   For media where links are technically not possible, `Data: © OpenStreetMap contributors (ODbL), Graphics: CC-BY-SA` is sufficient.
 - For websites, an email address of the operator must be easily identifiable and directly reachable in order to contact them if necessary. For apps, this applies to the app website and its entries in app stores.
 - Explicitly recommended: The URLs of our services should not be hardcoded into the app.
+- Human-initiated requests are acceptable up to an average limit of
+  10 requests per minute across the entire application (across all users).
+
 
 #### Technical Usage Requirements
 
@@ -201,10 +214,17 @@ Note: Standard web browsers without modified configuration normally comply with 
 - Use in apps that independently load tiles from tile.openstreetmap.de is prohibited without prior consent from the operator. For alternatives, please refer to the following sections of these terms of use.
 - Downloading tiles of larger areas (e.g., for offline use) is prohibited.
 - The tiles from tile.openstreetmap.de are licensed under CC-BY-SA 2.0.
+- Requests initiated by people are permitted up to a limit of an average of 10
+  requests per minute across the entire application. The average limit of 10
+  requests per minute applies to the total across all users.
 
 ### Additional Conditions for Use of the Routing Servers (routing.openstreetmap.de, valhalla1.openstreetmap.de)
 
-- Maximum one request per second.
+* Requests initiated by people are permitted up to a limit of an average of 10
+  requests per minute across the entire application. The average limit of 10
+  requests per minute applies to the total across all users.
+* Any automatically generated requests or scripts: a one-off total of 50,000
+  is permitted at 1 req/s, or an average of 1,000 per day.
 
 ### Privacy
 
@@ -230,4 +250,6 @@ Please note that each service is backed by only a single server. We do not guara
 
 See the [Imprint](https://www.fossgis.de/impressum.html) of FOSSGIS e.V.
 
-For questions, please contact info@fossgis.de.
+Please do not ask questions about how to interpret the terms of use or
+about exceptions. If in doubt, please use a commercial provider. We do
+not have the capacity to respond to such enquiries.
